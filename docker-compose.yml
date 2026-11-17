@@ -1,9 +1,6 @@
 services:
   jetlog:
-    image: 
-pbogre/jetlog
-:
-experimental
+    image: pbogre/jetlog:experimental
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
