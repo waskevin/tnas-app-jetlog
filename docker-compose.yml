@@ -4,3 +4,10 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      JETLOG_PORT: 3000
+      SECRET_KEY: ${SECRET_KEY:-change-this-secret-key}
+      ENABLE_EXTERNAL_APIS: ${ENABLE_EXTERNAL_APIS:-true}
+    ports:
+      - "10050:3000"
+    volumes:
+      - ./data:/data
